@@ -2,14 +2,14 @@
 header:
   version: 14
   includes:
-  - repo: meta-qcom
-    file: ci/base.yml
-  - repo: meta-qcom
-    file: ci/qcom-distro.yml
-  - repo: meta-qcom
-    file: ci/linux-qcom-next.yml
-  - repo: meta-qcom
-    file: ci/base.lock.yml
+    - repo: meta-qcom
+      file: ci/base.yml
+    - repo: meta-qcom
+      file: ci/qcom-distro.yml
+    - repo: meta-qcom
+      file: ci/linux-qcom-next.yml
+    - repo: meta-qcom
+      file: ci/base.lock.yml
 machine: radxa-dragon-q6a
 repos:
   meta-qcom:
