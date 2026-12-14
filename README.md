@@ -10,7 +10,7 @@ unless you want to update the kernel to a custom version.
 ## gokrazy kernel repository map
 
 | repository                         | source         | devices                       |
-|------------------------------------|----------------|-------------------------------|
+| ---------------------------------- | -------------- | ----------------------------- |
 | [gokrazy/kernel.rpi]               | [Raspberry Pi] | Pi 3, Pi 4, Pi 5, Pi Zero 2 W |
 | [gokrazy/kernel]                   | [kernel.org]   | Pi 3, Pi 4, Pi Zero 2 W       |
 | [gokrazy/kernel.amd64]             | [kernel.org]   | PC x86_64, VMs                |
@@ -38,12 +38,14 @@ pipx ensurepath
 ```
 
 Clone the kernel git repository:
+
 ```
 git clone --depth=1 https://github.com/ascension-association/kernel.q6a
 cd kernel.q6a
 ```
 
 And build a new kernel (takes about 10 minutes):
+
 ```
 (cd _build && ./_build.sh)
 ```
@@ -56,4 +58,3 @@ add the `"KernelPackage": "github.com/ascension-association/kernel.q6a",` entry 
 - [Navin Reddy tutorial](https://rootcommit.com/2026/board-bring-up-radxa-dragon-q6a-with-mainline-linux-and-yocto/)
 - [Gokrazy kernel.arm64](https://github.com/gokrazy/kernel.arm64)
 - [Qualcomm Linux](https://github.com/qualcomm-linux/meta-qcom/blob/master/recipes-kernel/linux/linux-qcom-next_git.bb)
-  
